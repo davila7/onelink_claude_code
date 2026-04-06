@@ -1,6 +1,6 @@
 <template>
   <div class="h-screen grid grid-cols-3 divide-x">
-    <div class="col-span-2 h-screen flex flex-col bg-slate-100">
+    <div class="col-span-2 h-screen flex flex-col bg-purple-200">
       <div class="flex-1 overflow-y-auto p-8">
         <app-form-profile
           v-model:name="data.n"
